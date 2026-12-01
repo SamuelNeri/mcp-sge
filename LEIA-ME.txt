@@ -1,0 +1,35 @@
+MCP DA API SGE
+
+Tenha o Python 3.11 ou superior instalado, acesso à internet e o CNPJ e o
+token de API cadastrados para sua empresa no SGE. Para usar as ferramentas
+no chat, abra o projeto no VS Code com GitHub Copilot ou no Cursor local.
+
+1. Extraia todos os arquivos de Kit-MCP-SGE.zip.
+2. Abra o instalador do seu sistema na pasta MCP-SGE extraída.
+   Windows    Abra Instalar-MCP-SGE.cmd.
+   Linux      No terminal, execute sh ./Instalar-MCP-SGE.sh.
+   macOS      No Terminal, execute sh ./Instalar-MCP-SGE.command.
+3. Informe o caminho da pasta do projeto que você abre no editor, escolha
+   o editor e digite o CNPJ da empresa. Quando o instalador pedir o token,
+   cole o token original do SGE e pressione Enter. A entrada fica oculta.
+4. Aguarde o diagnóstico. Se a chamada for aceita pelo SGE, reabra a pasta
+   do projeto no seu editor. No VS Code, selecione Copilot como destino da
+   sessão. Autorize o servidor SGE no editor se ele pedir para iniciá-lo.
+5. No chat do editor, escreva «Use sge_diagnosticar_conexao para verificar
+   minha conexão com o SGE». Após o teste, você pode pedir, por exemplo,
+   «Use o MCP do SGE para listar as contas cadastradas».
+
+Se aparecer HTTP 401, confira o CNPJ e o token. Informe o horário UTC que
+aparece no diagnóstico ao suporte do SGE se a recusa persistir. Execute
+o instalador novamente para atualizar o token da mesma empresa e reinicie
+o servidor MCP no editor.
+
+O token fica em um arquivo no diretório de dados do seu usuário, fora do
+projeto. Informe o token somente na janela do instalador. A configuração
+usa os caminhos desta máquina. Cada pessoa instala o kit em seu computador.
+
+A opção 3 gera um JSON para outros clientes MCP com suporte a stdio. Se a
+configuração do editor já existir e não puder ser atualizada, o instalador
+mostra o caminho de um JSON separado para adicionar a entrada sge no seu
+cliente MCP. Consulte README.md para os detalhes das ferramentas, filtros
+e configuração manual.
